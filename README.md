@@ -271,3 +271,9 @@ awesome-architecture/
 ## 🔗 友链
 
 - [LINUX DO](https://linux.do/) —— 新的理想型社区,一群热爱技术、乐于分享的开发者聚集地。
+
+
+## Contributing
+By submitting a pull request, you agree your contributions are licensed under Apache 2.0.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
